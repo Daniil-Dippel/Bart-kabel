@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#151a1c">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="BART ENERGY — интерактивный каталог электрооборудования. Один провод связывает все направления.">
+  <title>BART ENERGY — Сила соединения.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" as="font" type="font/woff" href="assets/fonts/noto-regular.woff" crossorigin>
+  <link rel="preload" as="font" type="font/woff" href="assets/fonts/noto-bold.woff" crossorigin>
+  <link rel="preload" as="image" href="assets/objects/hero-breaker.webp">
+  <link rel="stylesheet" href="catalog.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="core.js" defer></script>
+  <script src="raster3d.js" defer></script>
+  <script src="models.js" defer></script>
+  <script src="cable.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#catalog" data-i18n="skip">Перейти к каталогу</a>
+<div id="site-shell">
+  <svg id="cable-layer" class="cable-layer" aria-hidden="true" focusable="false"></svg>
+  <header class="header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand origin-brand" aria-label="BART ENERGY — главная"><img src="assets/logo-dark.webp" alt="BART ENERGY"><span class="brand-connector" id="cable-origin" aria-hidden="true"></span></a>
+      <nav class="desktop-nav" aria-label="Основные разделы">
+        <a class="nav-link active" href="#home" data-nav="home" data-i18n="home">Главная</a>
+        <a class="nav-link" href="#directions" data-nav="directions" data-i18n="directions">Категории</a>
+        <a class="nav-link" href="#catalog" data-nav="catalog" data-i18n="catalog">Каталог</a>
+        <a class="nav-link" href="#contact" data-nav="contact" data-i18n="contact">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <label class="language-select" aria-label="Язык / Language"><span data-icon="globe"></span><select id="language" aria-label="Язык сайта"><option value="ru">РУ</option><option value="kg">КЫР</option><option value="en">EN</option></select></label>
+        <button class="icon-button theme-button" type="button" data-action="theme" data-title="theme" aria-label="Переключить тему"><span data-icon="sun"></span></button>
+        <button class="icon-button" type="button" data-action="search" data-title="search" aria-label="Поиск"><span data-icon="search"></span></button>
+        <button class="button header-quote" type="button" data-action="quote"><span data-icon="bag"></span><span class="quote-label" data-i18n="quote">Заявка</span><span class="count-mark" data-quote-count>0</span></button>
+        <button class="icon-button mobile-toggle" id="mobile-toggle" type="button" data-action="menu" aria-expanded="false" aria-controls="mobile-menu" data-title="menu" aria-label="Меню"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Мобильное меню"><a href="#home" data-i18n="home">Главная</a><a href="#directions" data-i18n="directions">Категории</a><a href="#catalog" data-i18n="catalog">Каталог</a><a href="#contact" data-i18n="contact">Контакты</a></nav>
+      <div class="mobile-menu-settings"><div class="language-buttons"><button type="button" data-lang="ru">РУ</button><button type="button" data-lang="kg">КЫР</button><button type="button" data-lang="en">EN</button></div><button class="button subtle" type="button" data-action="theme"><span data-icon="sun"></span><span data-i18n="themeShort">Тема</span></button></div>
+    </div>
+  </header>
+  <main>
+    <section class="wire-hero" id="home">
+      <div class="hero-background" aria-hidden="true"></div>
+      <div class="hero-inner wire-container">
+        <div class="hero-copy">
+          <div class="wire-kicker"><span class="live-dot"></span><span>01 / <span data-i18n="heroKicker">ЭНЕРГИЯ В СИСТЕМЕ</span></span></div>
+          <h1><span class="hero-title-top" data-i18n="heroTitle1">Сила</span><span class="hero-title-gold" data-i18n="heroTitle2">соединения.</span></h1>
+          <p class="wire-description" data-i18n="heroDescription">От первой клеммы до целой системы. Найдите оборудование, которое нужно именно вашему проекту.</p>
+          <div class="wire-actions">
+            <a class="button hero-cta primary" href="#catalog"><span data-i18n="openCatalog">Открыть каталог</span><span data-icon="arrowUpRight"></span></a>
+            <a class="wire-link" href="#directions"><span data-i18n="browseDirections">Все направления</span><span data-icon="arrowDown"></span></a>
+          </div>
+          <div class="hero-facts"><div><b id="hero-total">47</b><span data-i18n="directionProducts">товаров</span></div><div><b id="hero-categories">10</b><span data-i18n="ribbonCategories">категорий</span></div><div class="fact-chain"><span class="fact-symbol" data-icon="link"></span><span data-i18n="heroConnection">Одна цепь.<br>Все компоненты.</span></div></div>
+        </div>
+        <div class="hero-visual" id="hero-visual">
+          <div class="hero-orbit" aria-hidden="true"><span class="orbit-cross"></span></div>
+          <div class="hero-grid" aria-hidden="true"></div>
+          <span class="hero-ghost-number" aria-hidden="true">01</span>
+          <div class="hero-tech-tag"><span class="tech-dot"></span><span data-i18n="heroTech">ЗАЩИТА ЦЕПЕЙ</span></div>
+          <button type="button" class="hero-machine" id="hero-machine" data-action="group-catalog" data-id="protection" data-title="heroProductLabel" aria-label="Посмотреть автоматы и щиты">
+            <img src="assets/objects/hero-breaker.webp" alt="Объёмный образ промышленного автоматического выключателя" width="1026" height="1380" fetchpriority="high">
+            <span id="hero-inlet" class="invisible-anchor" aria-hidden="true"></span><span id="hero-outlet" class="invisible-anchor" aria-hidden="true"></span>
+          </button>
+          <button class="hero-equipment-tag" type="button" data-action="group-catalog" data-id="protection"><span><small data-i18n="illustrationLabel">КОНЦЕПТ ОБОРУДОВАНИЯ</small><b data-i18n="heroProductLabel">Автоматы и щиты</b></span><span class="arrow-disc" data-icon="arrowUpRight"></span></button>
+          <div class="visual-coordinate" aria-hidden="true"><span>01 — 05</span><i></i><span> BART / ENERGY</span></div>
+        </div>
+      </div>
+      <div class="hero-line-caption wire-container"><div class="line-status"><span class="line-status-dot"></span><span data-i18n="lineConnected">ЛИНИЯ СОЕДИНЕНА</span><span class="status-divider"></span><span data-i18n="followCable">Следуйте за кабелем</span></div><button class="motion-toggle" type="button" data-action="motion" aria-pressed="true" data-title="motion"><span data-icon="motion"></span><span data-i18n="motion">Движение</span></button></div>
+    </section>
+
+    <section class="wire-directions" id="directions">
+      <div class="wire-container directions-inner" id="directions-inner">
+        <div class="direction-heading">
+          <div><div class="wire-kicker"><span class="station-index">02</span><span data-i18n="directionKicker">ТОЧКИ ПОДКЛЮЧЕНИЯ</span></div><h2><span data-i18n="directionTitle1">Одна линия.</span><br><em data-i18n="directionTitle2">Пять направлений.</em></h2></div>
+          <div class="direction-intro"><p data-i18n="directionDesc">Выберите ветвь, чтобы перейти к нужному оборудованию. Каждый раздел — часть общей системы.</p><a class="wire-link" href="#catalog"><span data-i18n="allEquipment">Всё оборудование</span><span data-icon="arrowUpRight"></span></a></div>
+        </div>
+        <div class="direction-grid" id="direction-grid" role="group" aria-label="Категории оборудования"></div>
+        <div class="direction-bottom"><span data-i18n="directionNote">Категории связаны одной визуальной линией.</span><span class="direction-counter">05 / 05</span></div>
+      </div>
+    </section>
+    <div class="catalog-surface" id="catalog-surface">
+    <section class="section catalog-section wire-container" id="catalog">
+      <span class="station-port" id="catalog-port" aria-hidden="true"></span><div class="section-heading"><div><div class="section-kicker"><span class="section-number">03</span><span data-i18n="catalogKicker">ВСЁ ОБОРУДОВАНИЕ</span></div><h2 data-i18n="catalogTitle">Найдите нужное<span>.</span></h2><p data-i18n="catalogDescription">Изучайте фотографии, характеристики и описания. Выбирайте без спешки.</p></div><button class="button secondary section-compare" type="button" data-action="comparison"><span data-icon="compare"></span><span data-i18n="compare">Сравнение</span><span class="light-count" data-compare-count>0</span></button></div>
+      <div class="catalog-toolbar">
+        <form class="catalog-search" id="catalog-search-form" role="search"><span data-icon="search"></span><input id="catalog-search" type="search" autocomplete="off" data-placeholder="searchPlaceholder" aria-label="Поиск по каталогу" placeholder="Название, маркировка или номинал"><button class="clear-search" type="button" data-action="clear-search" data-title="clearSearch" aria-label="Очистить поиск" hidden><span data-icon="x"></span></button><kbd class="search-key">/</kbd></form>
+        <button class="button filter-button secondary" id="filter-toggle" type="button" data-action="filters" aria-expanded="false" aria-controls="parameter-filters"><span data-icon="sliders"></span><span data-i18n="filters">Фильтры</span><span class="filter-dot" id="filter-dot" hidden></span></button>
+        <label class="sort-field"><span class="sr-only" data-i18n="sort">Сортировка</span><select id="sort"><option value="featured" data-i18n="sortFeatured">По подборке</option><option value="name" data-i18n="sortName">По названию</option><option value="current" data-i18n="sortCurrent">По номинальному току</option><option value="price" data-i18n="sortPrice">По цене</option></select></label>
+      </div>
+      <div class="category-bar" id="category-bar" role="group" aria-label="Группы товаров"></div>
+      <div class="parameter-filters" id="parameter-filters" hidden>
+        <div class="filter-field"><label for="category-select" data-i18n="category">Категория</label><select id="category-select"></select></div>
+        <div class="filter-field"><label for="current-min" data-i18n="current">Номинальный ток, А</label><div class="range"><input id="current-min" type="number" min="0" inputmode="decimal" data-placeholder="from" placeholder="От" aria-label="Минимальный ток"><span>—</span><input id="current-max" type="number" min="0" inputmode="decimal" data-placeholder="to" placeholder="До" aria-label="Максимальный ток"></div></div>
+        <div class="filter-field"><label for="voltage-select" data-i18n="voltage">Класс напряжения, кВ</label><select id="voltage-select"></select></div>
+        <button class="button subtle" type="button" data-action="reset-filters"><span data-icon="x"></span><span data-i18n="reset">Сбросить</span></button>
+        <p class="filter-error" id="filter-error" hidden></p>
+      </div>
+      <div class="result-line"><div><b id="result-count" aria-live="polite"></b><span class="result-divider"></span><span class="muted" id="result-group"></span></div><button class="text-button" type="button" id="reset-results" data-action="reset-filters" hidden data-i18n="resetFilters">Снять фильтры</button></div>
+      <div class="product-grid" id="product-grid" aria-label="Товары"></div>
+      <div class="load-more-wrap"><span class="muted" id="catalog-progress"></span><button class="button secondary load-more" type="button" id="load-more" data-action="load-more"><span data-i18n="loadMore">Показать ещё</span><span data-icon="plus"></span></button></div>
+      <noscript><div class="empty-state">Включите JavaScript, чтобы открыть интерактивный каталог.</div></noscript>
+    </section>
+
+    </div>
+    <section class="wire-story" id="about">
+      <div class="wire-container story-inner">
+        <div class="story-copy">
+          <div class="wire-kicker"><span class="station-index">04</span><span data-i18n="storyKicker">BART ENERGY / СВЯЗЬ</span></div>
+          <h2><span data-i18n="storyTitle1">Каждая деталь</span><br><em data-i18n="storyTitle2">имеет значение.</em></h2>
+          <p data-i18n="storyDesc">Электрозащита, коммутация, изоляторы, соединения и измерения — все направления каталога в одной системе.</p>
+          <a class="button primary" href="#catalog"><span data-i18n="openCatalog">Открыть каталог</span><span data-icon="arrowUpRight"></span></a>
+        </div>
+        <div class="story-visual"><div class="story-orbit" aria-hidden="true"></div><div class="story-number" aria-hidden="true">∞</div><img src="assets/objects/cable.webp" alt="" loading="lazy" width="897" height="901"><span class="story-label"><span class="tech-dot"></span><span data-i18n="storyVisualLabel">ОДНА НЕПРЕРЫВНАЯ ЛИНИЯ</span></span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wire-footer" id="contact">
+    <div class="wire-container footer-wire-inner">
+      <span id="footer-port" class="footer-port" aria-hidden="true"><i></i></span>
+      <div class="footer-main">
+        <div class="footer-company"><a href="#home" class="brand"><img src="assets/logo-dark.webp" alt="BART ENERGY"></a><p data-i18n="footerCaption">Электрооборудование. Бишкек, Кыргызстан.</p></div>
+        <div class="footer-nav"><span class="footer-heading" data-i18n="navigation">Разделы</span><a href="#directions" data-i18n="directions">Категории</a><a href="#catalog" data-i18n="catalog">Каталог</a><a href="#home" data-i18n="backTop">Наверх</a></div>
+        <div class="footer-contact"><span class="footer-heading" data-i18n="savedContact">Контакты из каталога</span><a class="footer-phone" href="tel:+996555772319">+996 555 772 319</a><p class="footer-address" data-i18n="savedAddress">Кыргызстан, г. Бишкек, ТК «Табылга», ул. Жибек-Жолу, 150</p></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 BART ENERGY</span><span data-i18n="footerDemo">Товары из сохранённого каталога BART. Объёмные сцены — художественная визуализация.</span><span class="footer-demo-label"><span class="tech-dot"></span><span data-i18n="demoVersion">Демонстрационная версия</span></span></div>
+    </div>
+  </footer>
+</div>
+<div class="selection-bar" id="selection-bar" hidden><div class="selection-summary"><span data-icon="compare"></span><div><b data-i18n="compare">Сравнение</b><span id="comparison-short"></span></div></div><button type="button" class="button primary" data-action="comparison" data-i18n="openCompare">Открыть</button><button class="icon-button" type="button" data-action="clear-compare" data-title="clearComparison" aria-label="Очистить сравнение"><span data-icon="x"></span></button></div>
+<dialog class="overlay" id="overlay" aria-labelledby="overlay-title"><div id="overlay-content" class="overlay-content"></div></dialog>
+<div class="toast-stack" id="toast-stack" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
